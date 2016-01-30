@@ -211,3 +211,21 @@ InfinityVariables.useReflections = true;
 InfinityVariables.useShadows = true;
 InfinityVariables.useVolumetricLight = true;
 ```
+
+# Assets
+
+Los assets tienen que ser almacenados junto al ".jar" del proyecto, de otra manera no seran cargados.
+
+- /assets
+- /assets/fonts // TTF Fonts
+- /assets/models // OBJ Models
+- /assets/shaders // Custom shaders
+- /assets/sounds // Sounds
+- /assets/textures // Textures root folder
+- /assets/textures/entity // Entity Textures
+- /assets/textures/menu // Menu Textures
+- /assets/textures/particles // Particle Textures
+- /assets/textures/skybox // Skybox root folder
+- /assets/textures/skybox/day // Skybox day Texture
+- /assets/textures/skybox/night // Skybox night Texture
+
