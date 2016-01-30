@@ -219,13 +219,13 @@ Los assets tienen que ser almacenados junto al ".jar" del proyecto, de otra mane
 - /assets
 - /assets/fonts // TTF Fonts
 - /assets/models // OBJ Models
-- /assets/shaders // Custom shaders
-- /assets/sounds // Sounds
-- /assets/textures // Textures root folder
-- /assets/textures/entity // Entity Textures
-- /assets/textures/menu // Menu Textures
-- /assets/textures/particles // Particle Textures
-- /assets/textures/skybox // Skybox root folder
-- /assets/textures/skybox/day // Skybox day Texture
-- /assets/textures/skybox/night // Skybox night Texture
+- /assets/shaders // Shaders personalizados
+- /assets/sounds // Sonidos
+- /assets/textures // Texturas
+- /assets/textures/entity // Texturas de entidades
+- /assets/textures/menu // Texturas de menus
+- /assets/textures/particles // Texturas de particulas
+- /assets/textures/skybox // Texturas de Skybox
+- /assets/textures/skybox/day // Texturas de Skybox Dia
+- /assets/textures/skybox/night // Texturas de Skybox Noche
 
