@@ -200,7 +200,7 @@ public class Demo implements State {
 
 # Habilitando efectos graficos
 
-Para habilitar efectos graficos es muy simple, basta con cambiar los booleans que se encuentran en "VoxelVariables". Esto se debe hacer en el constructor del estado principal.
+Para habilitar efectos graficos es muy simple, basta con cambiar los booleans que se encuentran en "InfinityVariables". Esto se debe hacer en el constructor del estado principal.
 
 ```java
 InfinityVariables.useDOF = true;
