@@ -217,8 +217,8 @@ InfinityVariables.useVolumetricLight = true;
 Los assets tienen que ser almacenados junto al ".jar" del proyecto, de otra manera no seran cargados.
 
 - /assets
-- /assets/fonts // TTF Fonts
-- /assets/models // OBJ Models
+- /assets/fonts // TTF Font
+- /assets/models // Modelos OBJ
 - /assets/shaders // Shaders personalizados
 - /assets/sounds // Sonidos
 - /assets/textures // Texturas
